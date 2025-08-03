@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+}
+
+#cabecalho {
+    background-color: rgba(1, 15, 42, 0.862);
+    color: white;
+    padding: 15px 10px 90px;
+    text-align: center;
+    position: relative;
+}
+
+#cabecalho .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.titulo {
+    font-size: 34px;
+    margin: 0;
+    text-align: center;
+    width: 100%;
+}
+
+.cargo {
+    font-size: 18px;
+    padding-bottom: 10px;
+    margin: 0;
+    text-align: center;
+    width: 100%;
+}
+
+/* FOTO CENTRALIZADA */
+.foto-container {
+    position: absolute;
+    bottom: -65px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.foto-container {
+    position: static;
+    left: unset;
+    bottom: unset;
+    transform: none;
+    margin: 0 auto 16px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    padding: 2px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.foto-perfil {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.foto-perfil {
+    width: 76px;
+    height: 76px;
+}
+
+.botao-download {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.botao-download a {
+    background-color: #01224a;
+    color: white;
+    padding: 12px 12px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s, transform 0.2s;
+}
+
+.botao-download a:hover {
+    background-color: #024587;
+    transform: translateY(-2px);
+}
+
+.botao-download i {
+    margin-right: 8px;
+}
+
+.botoes-contato {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    /* Espaçamento entre os botões */
+}
+
+.botoes-contato a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #0077b5;
+    color: white;
+    border-radius: 20%;
+    /* Deixa o botão redondo */
+    text-decoration: none;
+    font-size: 22px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.botoes-contato a:hover {
+    background-color: #005f8d;
+    transform: scale(1.1);
+}
+
+.botoes-contato i {
+    margin: 0;
+    /* Remove a margem do ícone */
+}
+
+.botoes-contato a:nth-child(2) {
+    background-color: #d93025;
+    /* Cor para o botão de e-mail */
+}
+
+.botoes-contato a:nth-child(3) {
+    background-color: #25D366;
+    /* Cor para o botão de e-mail */
+}
+.main-container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* SOBRE MIM */
+.sobre-mim {
+    background-color: rgba(233, 233, 233, 0.749);
+    padding: 5rem 2rem 2rem 2rem;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin-bottom: 30px;
+}
+
+.perfil-pessoal {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.subtitulo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+ }
+
+/* EXPERIÊNCIAS */
+.container-experiencias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.container-experiencias .experiencias:nth-child(5) {
+    grid-column: span 2;
+    /* Faz a quinta experiência ocupar duas colunas */
+}
+
+
+
+.experiencias {
+    flex: 1;
+    /* cada uma ocupa o mesmo espaço */
+    min-width: 300px;
+    /* evita que fiquem muito pequenas */
+    padding: 30px;
+    border-radius: 12px;
+    background-color: rgba(239, 239, 239, 0.749);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease;
+    /* Suaviza a animação */
+
+}
+
+.experiencias:hover {
+    transform: scale(1.10);
+    /* Aumenta o tamanho ao passar o mouse */
+}
+
+.texto {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.container-footer {
+    background-color: rgba(1, 15, 42, 0.862);
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px 0;
+}
+
+.text-footer {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+    #cabecalho {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 80px;
+    }
+    .foto-container {
+        position: static;
+        left: unset;
+        bottom: unset;
+        transform: none;
+        margin: 0 auto 16px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: white;
+        border-radius: 50%;
+        width: 90px;
+        height: 90px;
+        padding: 2px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .foto-perfil {
+        width: 76px;
+        height: 76px;
+    }
+    .main-container {
+        padding: 0 12px;
+    }
+    .sobre-mim {
+        padding: 16px 10px;
+    }
+    .container-experiencias {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        width: 100%;
+    }
+    .experiencias {
+        min-width: unset;
+        padding: 12px 10px;
+        margin-bottom: 12px;
+    }
+    .botoes-contato {
+        flex-direction: row;
+        gap: 8px;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    .botoes-contato a {
+        width: 34px;
+        height: 34px;
+        font-size: 1rem;
+        padding: 0;
+        min-width: 0;
+        box-sizing: border-box;
+        justify-content: center;
+    }
+    .botao-download {
+        margin-bottom: 0;
+    }
+    .botao-download a {
+        font-size: 1rem;
+        padding: 7px 12px;
+        width: 100%;
+        max-width: 260px;
+        justify-content: center;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 480px) {
+    .container,
+    .main-container,
+    .container-footer {
+        padding: 0 8px;
+    }
+    .foto-container {
+        width: 70px;
+        height: 70px;
+        padding: 1px;
+    }
+    .foto-perfil {
+        width: 58px;
+        height: 58px;
+    }
+    .sobre-mim {
+        padding: 8px 4px;
+    }
+    .experiencias {
+        padding: 6px 4px;
+        margin-bottom: 10px;
+    }
+    .container-experiencias {
+        gap: 10px;
+    }
+    .botoes-contato a {
+        width: 28px;
+        height: 28px;
+        font-size: 0.95rem;
+    }
+    .botao-download a {
+        font-size: 0.95rem;
+        padding: 6px 10px;
+        max-width: 200px;
+    }
+}
+
